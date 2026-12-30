@@ -3,3 +3,6 @@ __pycache__/
 *.pyo
 *.egg-info/
 .env
+
+# Local project notes
+/CODEX_CONTEXT.md
